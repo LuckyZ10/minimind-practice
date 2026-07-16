@@ -55,8 +55,8 @@
 
 ### W1 · 环境推理 + 模型结构（上）
 
-- [ ] 👉 🔄 Day 1 · 读 README 全链路 + 装环境 + 验证后端（CUDA/CPU/MPS）— 进行中(2026-07-16 起)
-- [ ] Day 2 · 下权重 + 跑 `eval_llm.py` 体验推理 + 目录对照表
+- [x] ✅ Day 1 · 读 README 全链路 + 装环境 + 验证后端（CUDA True）— 完成 2026-07-16
+- [ ] 👉 Day 2 · 下权重 + 跑 `eval_llm.py` 体验推理 + 目录对照表
 - [ ] Day 3 · `MiniMindConfig` + `RMSNorm` + **RoPE**（手推旋转矩阵）
 - [ ] Day 4 · `Attention`：Q/K/V、**GQA**、**KV Cache**、causal mask、FlashAttn
 - [ ] Day 5 · `MLP`（SwiGLU）+ **MoE**（router / top-1 / 负载均衡 loss）

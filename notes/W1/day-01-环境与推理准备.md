@@ -71,7 +71,20 @@
 
 ---
 
+## 🧠 全链路梳理（已掌握 · 2026-07-16）
+
+一句话：**数据 → 预训练 → SFT → 对齐 → 推理**。
+
+- ① 预训练 `pretrain_t2t.jsonl`（`{"text":...}` → next-token）→ `pretrain_*.pth`
+- ② SFT `sft_t2t.jsonl`（多轮 conversations）→ `full_sft_*.pth`（**loss 只在 assistant 段**）
+- ③ 对齐：DPO（`dpo.jsonl` chosen/rejected）/ PPO·GRPO（`rlaif.jsonl`）/ Agentic（`agent_rl.jsonl`）
+- ④ 推理：`eval_llm.py --weight full_sft`
+- 🚀 快速复现 Zero：`pretrain_t2t_mini + sft_t2t_mini`（`max_seq_len≈768`）
+- 🔁 续训 `--from_resume 1`；🖥️ 多卡 `torchrun`；📊 日志 swanlab（国内）
+
+> 完整速查表（数据→脚本→产出→目标）见 [知识沉淀.md → 全局速查](../知识沉淀.md)。README 深处细节（各数据来源/开源协议）按需回查，不必死记。
+
 ## 📦 沉淀到知识库
 
-- 全链路一句话 + 四阶段产出 → 待读完 README 后补进 [知识沉淀.md](../知识沉淀.md) 的「全局速查」小节。
-- Python 3.14 环境坑 → 已记在本文 + [requirements_py314.txt](../../requirements_py314.txt)，下次直接复用。
+- ✅ 全链路 + 四阶段产出表 + 数据集速查 → 已补进 [知识沉淀.md](../知识沉淀.md) 的「全局速查」。
+- Python 3.14 环境坑 → 已记在本文 + [requirements_py314.txt](../../requirements_py314.txt)。
