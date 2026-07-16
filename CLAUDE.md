@@ -56,8 +56,8 @@
 ### W1 · 环境推理 + 模型结构（上）
 
 - [x] ✅ Day 1 · 读 README 全链路 + 装环境 + 验证后端（CUDA True）— 完成 2026-07-16
-- [x] ✅ Day 2 · 下权重 + 跑 `eval_llm.py` 体验推理 + 目录对照表 — 完成 2026-07-16
-- [ ] 👉 Day 3 · `MiniMindConfig` + `RMSNorm` + **RoPE**（手推旋转矩阵）
+- [ ] 👉 🔄 Day 2 · 下权重 + 跑 `eval_llm.py` 体验推理 + 目录对照表 — 之前由 Claude 代跑,**需自己重做才算完成**
+- [ ] Day 3 · `MiniMindConfig` + `RMSNorm` + **RoPE**（手推旋转矩阵）
 - [ ] Day 4 · `Attention`：Q/K/V、**GQA**、**KV Cache**、causal mask、FlashAttn
 - [ ] Day 5 · `MLP`（SwiGLU）+ **MoE**（router / top-1 / 负载均衡 loss）
 - [ ] Day 6 · notebook 动手：喂随机序列 print 每层 shape（懂了没的检验点）
@@ -102,6 +102,8 @@
 > - **我卡住或报错**：Claude 解释原因 + 把**错误点**记进 [知识沉淀.md → 踩坑记录](notes/知识沉淀.md) 和当日笔记「卡点」。
 > - **我做对了**：Claude 确认 + 沉淀关键点，不抢答。
 > - **该 Claude 讲的尽管讲**：概念讲解、源码逐行解释、画结构图、shape 推导——这是引导不是代劳。
+> - **🚫 不主动执行任何命令 / 脚本 / 安装 / 下载**（Bash、pip、git、python 脚本、下载等）——**只有学习者明确说「跑 / 执行 / 帮我跑」时才跑**；读源码用于讲解除外。给指令即可，让学习者亲手敲。
+> - **📝 每天记录 SOP**：当日笔记写一份**可复现的标准操作流程**（步骤 + 命令 + 预期结果），并汇总到 [notes/SOP.md](notes/SOP.md) 作为长期 runbook。
 
 我在一次会话里通常会做下面几件事之一，请按对应方式响应：
 
