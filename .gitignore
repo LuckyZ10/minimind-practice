@@ -1,0 +1,37 @@
+# Python 虚拟环境（2.5GB+，绝不提交）
+.venv/
+venv/
+env/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 训练产出 / 模型权重（体积大，不提交；需要时单独管理）
+out/
+*.pth
+*.bin
+*.pt
+*.safetensors
+
+# 下载的模型权重目录
+minimind-*/
+minimind-v*/
+
+# 数据集（通常很大，不提交；按需单独放）
+dataset/*.jsonl
+*.parquet
+
+# 日志 / 实验记录
+wandb/
+swanlog/
+runs/
+*.log
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
