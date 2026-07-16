@@ -56,8 +56,8 @@
 ### W1 · 环境推理 + 模型结构（上）
 
 - [x] ✅ Day 1 · 读 README 全链路 + 装环境 + 验证后端（CUDA True）— 完成 2026-07-16
-- [ ] 👉 Day 2 · 下权重 + 跑 `eval_llm.py` 体验推理 + 目录对照表
-- [ ] Day 3 · `MiniMindConfig` + `RMSNorm` + **RoPE**（手推旋转矩阵）
+- [x] ✅ Day 2 · 下权重 + 跑 `eval_llm.py` 体验推理 + 目录对照表 — 完成 2026-07-16
+- [ ] 👉 Day 3 · `MiniMindConfig` + `RMSNorm` + **RoPE**（手推旋转矩阵）
 - [ ] Day 4 · `Attention`：Q/K/V、**GQA**、**KV Cache**、causal mask、FlashAttn
 - [ ] Day 5 · `MLP`（SwiGLU）+ **MoE**（router / top-1 / 负载均衡 loss）
 - [ ] Day 6 · notebook 动手：喂随机序列 print 每层 shape（懂了没的检验点）
@@ -96,6 +96,12 @@
 ---
 
 ## 🤝 给 Claude 的工作约定（**重要，每次都要遵守**）
+
+> ⚠️ **最高原则（2026-07-16 学习者反馈，优先级最高）：我要自己动手学会，Claude 只做「引导 + 记录」，绝不代劳。**
+> - **命令 / 代码由我亲自跑**：Claude 给出「该做什么、命令长什么样、预期看到什么」，让我执行；**不要替我 download / 跑脚本 / 写答案 / 抄代码**。
+> - **我卡住或报错**：Claude 解释原因 + 把**错误点**记进 [知识沉淀.md → 踩坑记录](notes/知识沉淀.md) 和当日笔记「卡点」。
+> - **我做对了**：Claude 确认 + 沉淀关键点，不抢答。
+> - **该 Claude 讲的尽管讲**：概念讲解、源码逐行解释、画结构图、shape 推导——这是引导不是代劳。
 
 我在一次会话里通常会做下面几件事之一，请按对应方式响应：
 
