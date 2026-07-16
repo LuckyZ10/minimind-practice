@@ -34,6 +34,21 @@
 
 ---
 
+## 🛠️ 本地环境（已就绪 · 2026-07-16）
+
+- **Python**：3.14.4（系统全局，`D:\softwares\python314`）
+- **虚拟环境**：`practice/.venv`（隔离）。所有命令用它，别用全局 python：
+  - 跑脚本：`.venv/Scripts/python.exe <脚本>`
+  - 装包：`.venv/Scripts/python.exe -m pip install <包>`
+- **关键库**：torch `2.13.0+cu126`（**CUDA True**，RTX 4080 SUPER 16GB）/ transformers `5.14.1` / numpy `2.5.1` / einops / safetensors / accelerate
+- **依赖清单**：[requirements_py314.txt](requirements_py314.txt)（分阶段、Python 3.14 兼容；原版旧 pin 如 `numpy==1.26.4` 在 3.14 无轮子，故放宽）
+- **GitHub**：已推到自己私有仓库 https://github.com/LuckyZ10/minimind-practice（分支 `main`）
+  - 推送已配 **Clash 代理 `http://127.0.0.1:7890`**（仓库本地配置；直连 github 被墙）。`git push` 直接可用。
+  - 源码仓库 `../github/minimind/` 不受影响（它走 gitclone.com 镜像）。
+- **后续按需装**：jieba/jsonlines/datasets（数据 Day11–16）、wandb 或 swanlab（训练日志 Day16）、streamlit/flask（部署 Day27）。
+
+---
+
 ## 🎯 进度看板
 
 > 每完成一天就把它标 `[x]`，并补上完成日期。`👉` 表示当前所在位置。
